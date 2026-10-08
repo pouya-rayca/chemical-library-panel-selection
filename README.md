@@ -27,3 +27,9 @@ Use unique connected SMILES. Supply a group label per row, upper limits keyed by
 ## Scope
 
 Coverage depends on radius-two, 2048-bit Morgan fingerprints. The quadratic similarity matrix is designed for modest libraries. Coverage alone measures neither experimental activity nor safety. The example uses synthetic data. Its results are a check on the implementation and carry no empirical performance claim.
+
+## Validation study
+
+Benchmark greedy coverage against an exact small-library oracle. Enumerate combinations after fixing the mandatory members. Skip the search explicitly when the unconstrained count exceeds 50,000. A reported gap of zero certifies optimality only for the supplied finite instance.
+
+See the [analysis](paneldiversity/audit.py) and [regression cases](tests/test_audit.py). The command includes these results under `audit`.

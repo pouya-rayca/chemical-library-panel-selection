@@ -1,4 +1,16 @@
 {
+  "audit": {
+    "coverage": 0.6205248564072093,
+    "feasible_panels": 83,
+    "greedy_gap": 0.0,
+    "panel": [
+      0,
+      4,
+      5,
+      6
+    ],
+    "status": "optimal"
+  },
   "gains_after_required": [
     0.1736903500969997,
     0.11059351276742581,
