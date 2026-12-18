@@ -1,47 +1,53 @@
-# Panel Diversity
+# Selecting a representative molecular panel with family limits
 
-Select representative molecular panels with fingerprint coverage and constrained submodular optimization.
+A small panel can cover most of a library and still miss a rare family. The objective here rewards the closest selected analogue for every library member, with optional weights and a ceiling on each family.
 
-## Research question
+Select representative molecular panels with fingerprint coverage and constrained submodular optimization. The package runs as a Python command or as a local experiment service. The included study uses synthetic examples.
 
-How much of a chemical library can a small reference panel represent? Each library member contributes its importance weight times its highest Tanimoto similarity to a selected molecule. Greedy selection maximizes marginal gain under group caps. A priority queue reuses previous gains as upper bounds because the objective has diminishing returns.
+```mermaid
+flowchart LR
+    A["Fingerprint matrix"]
+    B["Required members"]
+    C["Marginal coverage heap"]
+    D["Capacity checks"]
+    E["Exact small-panel comparison"]
+    A --> B --> C --> D --> E
+```
 
-## Run an experiment
+## Run the study
 
-Use Python 3.11 or 3.12. The example runs locally without API keys or a network connection after installation.
+Use Python 3.11 or 3.12 from the repository root.
 
 ```sh
 python -m venv .venv
 . .venv/bin/activate
-python -m pip install -e '.[test]'
+python -m pip install -e '.[test,service]'
 panel-diversity examples/input.json
+python -m paneldiversity.experiment
 python -m pytest -q
 ```
 
-[Input fixture](examples/input.json) · [Example output](examples/report.json) · [Implementation](paneldiversity/model.py)
+The first command after installation reads [this input](examples/input.json) and writes a JSON report to standard output. The second runs the [controlled study](paneldiversity/experiment.py). Compare your output with the [reference report](examples/report.json) and [recorded experiment](examples/experiment.json). Minor floating-point differences can occur across numerical libraries.
 
-## Data and interpretation
+## What to look for
 
-Use unique connected SMILES. Supply a group label per row, upper limits keyed by group and a panel size. Optional required indices are zero-based. Positive weights default to one. The objective is divided by total weight, so complete self-coverage scores one. Ties favor the earliest index.
+Compares the coverage of greedy and farthest-first selection with exact enumeration across six panel sizes.
 
-## Scope
+Inspect the assignment vector and minimum similarity alongside the mean. Mandatory members consume capacity before the first greedy step. An upper cap alone does not ensure a family appears in the result. A required member can enforce representation for a specific family.
+
+## Read the implementation
+
+| Question | Start here |
+| --- | --- |
+| Which assumptions drive the result? | [Derivation, worked example and failure modes](docs/methods.md) |
+| What does the estimator actually compute? | [Core implementation](paneldiversity/model.py) and [audit](paneldiversity/audit.py) |
+| Which checks are independent? | [Verification protocol](docs/verification.md) and [Rust computation](native/check.rs) |
+| How are runs stored and compared? | [Architecture and transaction model](docs/architecture.md) |
+| How do I replay a batch? | [Operator guide](docs/operations.md) |
+| How do I challenge the assumptions? | [Tests](tests) and [experiment design](docs/experiment.md) |
+
+## Scope and provenance
 
 Coverage depends on radius-two, 2048-bit Morgan fingerprints. The quadratic similarity matrix is designed for modest libraries. Coverage alone measures neither experimental activity nor safety. The example uses synthetic data. Its results are a check on the implementation and carry no empirical performance claim.
 
-## Validation study
-
-Benchmark greedy coverage against an exact small-library oracle. Enumerate combinations after fixing the mandatory members. Skip the search explicitly when the unconstrained count exceeds 50,000. A reported gap of zero certifies optimality only for the supplied finite instance.
-
-See the [analysis](paneldiversity/audit.py) and [regression cases](tests/test_audit.py). The command includes these results under `audit`.
-
-## Reproduce the experiment
-
-**Trace the coverage frontier under a chemical family cap**
-
-For each panel size, compare the lazy solution with exact enumeration and a farthest-first baseline seeded at the first library member. Both heuristics obey the same group caps. Farthest-first minimizes similarity to the nearest selected member and does not directly optimize mean coverage.
-
-```sh
-python -m paneldiversity.experiment
-```
-
-[Experiment code](paneldiversity/experiment.py) · [Recorded results](examples/experiment.json) · [Checks](tests/test_experiment.py)
+This research prototype includes AI-assisted code and documentation. The model, audit, experiment and Rust calculation are specific to this project. The local run service, Go client and Java comparison utility follow a shared implementation across the portfolio so each repository can run independently.
