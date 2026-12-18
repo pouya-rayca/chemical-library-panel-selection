@@ -14,7 +14,7 @@ def audit(data, result):
     k = data["size"] - len(fixed)
     total = comb(len(rest), k)
     if total > 50000:
-        return dict(status="skipped", combinations=total)
+        return {"status": "skipped", "combinations": total}
     sim, w = prepare(data)
     best = -1
     checked = 0
@@ -27,10 +27,10 @@ def audit(data, result):
         score = float(sim[indices].max(0) @ w)
         if score > best:
             best, panel = score, indices
-    return dict(
-        status="optimal",
-        panel=panel,
-        coverage=best,
-        greedy_gap=best - result["weighted_coverage"],
-        feasible_panels=checked,
-    )
+    return {
+        "status": "optimal",
+        "panel": panel,
+        "coverage": best,
+        "greedy_gap": best - result["weighted_coverage"],
+        "feasible_panels": checked,
+    }
