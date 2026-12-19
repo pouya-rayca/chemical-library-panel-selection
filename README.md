@@ -2,7 +2,17 @@
 
 A small panel can cover most of a library and still miss a rare family. The objective here rewards the closest selected analogue for every library member, with optional weights and a ceiling on each family.
 
-Select representative molecular panels with fingerprint coverage and constrained submodular optimization. The package runs as a Python command or as a local experiment service. The included study uses synthetic examples.
+[Replicate the comparison](RESEARCH.md) · [Run locally](#run-the-study) · [Methods](docs/methods.md) · [Verification](docs/verification.md) · [Service guide](docs/operations.md)
+
+## Which molecules lose representation when a family gets priority?
+
+The exact optimizer confirms the greedy panel’s weighted objective in the small fixture. Doubling pyridyl weights still drops the lowest similarity from **0.375 to 0.273** and removes the only selected thiophene. [See the sensitivity analysis →](RESEARCH.md)
+
+## How much does panel choice change prediction error?
+
+In a [ten-seed benchmark](hydration/replicates.json) with 642 FreeSolv molecules, selecting 128 labels by integrated variance reduced mean absolute error from 1.866 to 1.785 kcal/mol when close neighbors were held together. With only 16 labels the same rule beat random selection in six of ten runs.
+
+[FreeSolv hydration benchmark](hydration/README.md) · [Study implementation](hydration/)
 
 ```mermaid
 flowchart LR
@@ -27,18 +37,6 @@ npm test
 npm start
 ```
 
-## Additional analysis
-
-**[Protecting the worst represented library member](docs/advanced-computation.md)**
-
-The primary optimizer rewards high average similarity. A small or lightly weighted chemical family can receive little coverage even when that average looks attractive. The [Go solver](science/main.go) asks for the largest similarity floor that every library member can reach through at least one selected representative.
-
-```sh
-python science/export.py < examples/input.json | go run ./science
-```
-
-[Go implementation](science/main.go) · [Test cases](science/main_test.go) · [Example result](science/result.json)
-
 ## Run the study
 
 Use Python 3.11 or 3.12 from the repository root.
@@ -59,6 +57,16 @@ The first command after installation reads [this input](examples/input.json) and
 Compares the coverage of greedy and farthest-first selection with exact enumeration across six panel sizes.
 
 Inspect the assignment vector and minimum similarity alongside the mean. Mandatory members consume capacity before the first greedy step. An upper cap alone does not ensure a family appears in the result. A required member can enforce representation for a specific family.
+
+## [Protecting the worst represented library member](docs/advanced-computation.md)
+
+The primary optimizer rewards high average similarity. A small or lightly weighted chemical family can receive little coverage even when that average looks attractive. The [Go solver](science/main.go) asks for the largest similarity floor that every library member can reach through at least one selected representative.
+
+```sh
+python science/export.py < examples/input.json | go run ./science
+```
+
+[Go implementation](science/main.go) · [Test cases](science/main_test.go) · [Example result](science/result.json)
 
 ## Read the implementation
 
