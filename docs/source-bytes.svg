@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 142" role="img">
+<title>Tracked source bytes including tests. Python 24,494 bytes, JavaScript 20,603 bytes, Go 13,775 bytes, CSS 4,297 bytes, Java 3,986 bytes, Rust 1,985 bytes, SQL 847 bytes, HTML 660 bytes, Shell 475 bytes.</title>
+<rect width="760" height="142" rx="7" fill="#f3f6f9"/>
+<rect x="16.000" y="15" width="250.719" height="12" fill="#3259a5"/>
+<circle cx="22" cy="47" r="5" fill="#3259a5"/>
+<text x="34" y="52" font-family="system-ui,sans-serif" font-size="15" fill="#152938">Python · 24,494 B</text>
+<rect x="266.719" y="15" width="210.891" height="12" fill="#965c04"/>
+<circle cx="266" cy="47" r="5" fill="#965c04"/>
+<text x="278" y="52" font-family="system-ui,sans-serif" font-size="15" fill="#152938">JavaScript · 20,603 B</text>
+<rect x="477.610" y="15" width="141.000" height="12" fill="#087e91"/>
+<circle cx="510" cy="47" r="5" fill="#087e91"/>
+<text x="522" y="52" font-family="system-ui,sans-serif" font-size="15" fill="#152938">Go · 13,775 B</text>
+<rect x="618.610" y="15" width="43.984" height="12" fill="#7056bb"/>
+<circle cx="22" cy="77" r="5" fill="#7056bb"/>
+<text x="34" y="82" font-family="system-ui,sans-serif" font-size="15" fill="#152938">CSS · 4,297 B</text>
+<rect x="662.594" y="15" width="40.800" height="12" fill="#a15616"/>
+<circle cx="266" cy="77" r="5" fill="#a15616"/>
+<text x="278" y="82" font-family="system-ui,sans-serif" font-size="15" fill="#152938">Java · 3,986 B</text>
+<rect x="703.394" y="15" width="20.318" height="12" fill="#a23b54"/>
+<circle cx="510" cy="77" r="5" fill="#a23b54"/>
+<text x="522" y="82" font-family="system-ui,sans-serif" font-size="15" fill="#152938">Rust · 1,985 B</text>
+<rect x="723.712" y="15" width="8.670" height="12" fill="#6449a0"/>
+<circle cx="22" cy="107" r="5" fill="#6449a0"/>
+<text x="34" y="112" font-family="system-ui,sans-serif" font-size="15" fill="#152938">SQL · 847 B</text>
+<rect x="732.382" y="15" width="6.756" height="12" fill="#b44134"/>
+<circle cx="266" cy="107" r="5" fill="#b44134"/>
+<text x="278" y="112" font-family="system-ui,sans-serif" font-size="15" fill="#152938">HTML · 660 B</text>
+<rect x="739.138" y="15" width="4.862" height="12" fill="#3c7455"/>
+<circle cx="510" cy="107" r="5" fill="#3c7455"/>
+<text x="522" y="112" font-family="system-ui,sans-serif" font-size="15" fill="#152938">Shell · 475 B</text>
+</svg>
