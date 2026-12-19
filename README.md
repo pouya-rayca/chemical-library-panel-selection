@@ -1,0 +1,29 @@
+# Panel Diversity
+
+Select representative molecular panels with fingerprint coverage and constrained submodular optimization.
+
+## Research question
+
+How much of a chemical library can a small reference panel represent? Each library member contributes its importance weight times its highest Tanimoto similarity to a selected molecule. Greedy selection maximizes marginal gain under group caps. A priority queue reuses previous gains as upper bounds because the objective has diminishing returns.
+
+## Run an experiment
+
+Use Python 3.11 or 3.12. The example runs locally without API keys or a network connection after installation.
+
+```sh
+python -m venv .venv
+. .venv/bin/activate
+python -m pip install -e '.[test]'
+panel-diversity examples/input.json
+python -m pytest -q
+```
+
+[Input fixture](examples/input.json) · [Example output](examples/report.json) · [Implementation](paneldiversity/model.py)
+
+## Data and interpretation
+
+Use unique connected SMILES. Supply a group label per row, upper limits keyed by group and a panel size. Optional required indices are zero-based. Positive weights default to one. The objective is divided by total weight, so complete self-coverage scores one. Ties favor the earliest index.
+
+## Scope
+
+Coverage depends on radius-two, 2048-bit Morgan fingerprints. The quadratic similarity matrix is designed for modest libraries. Coverage alone measures neither experimental activity nor safety. The example uses synthetic data. Its results are a check on the implementation and carry no empirical performance claim.
