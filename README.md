@@ -14,11 +14,24 @@ flowchart LR
     A --> B --> C --> D --> E
 ```
 
+## Interactive explorer
+
+**[Explore coverage with Preact and HTM](explorer/README.md)**
+
+Select molecular pairs in a fingerprint heatmap, compare average and worst-case coverage, and try a constrained replacement. The bundled synthetic example runs locally. Imported JSON stays in the browser.
+
+```sh
+cd explorer
+npm ci
+npm test
+npm start
+```
+
 ## Additional analysis
 
 **[Protecting the worst represented library member](docs/advanced-computation.md)**
 
-The primary optimizer rewards high average similarity. A small or lightly weighted chemical family can receive little coverage even when that average looks attractive. The [Go solver](../science/main.go) asks for the largest similarity floor that every library member can reach through at least one selected representative.
+The primary optimizer rewards high average similarity. A small or lightly weighted chemical family can receive little coverage even when that average looks attractive. The [Go solver](science/main.go) asks for the largest similarity floor that every library member can reach through at least one selected representative.
 
 ```sh
 python science/export.py < examples/input.json | go run ./science

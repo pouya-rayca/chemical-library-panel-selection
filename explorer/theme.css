@@ -1,0 +1,300 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  color: #19343b;
+  background: #f2f5f3;
+  font:
+    15px/1.5 system-ui,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+body {
+  margin: 0;
+}
+main {
+  width: min(1160px, 96%);
+  margin: auto;
+}
+header,
+.toolbar,
+.slider,
+.legend,
+.swap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+header {
+  background: #112f39;
+  color: white;
+  padding: 28px 30px;
+  margin: 16px 0 20px;
+  justify-content: space-between;
+  border-top: 5px solid #61d3bb;
+}
+header small {
+  letter-spacing: 1.75px;
+  color: #8ce7d3;
+  font-weight: 650;
+}
+h1,
+h2 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  line-height: 1.15;
+  margin: 0;
+}
+h1 {
+  font-size: clamp(34px, 5vw, 52px);
+  margin-top: 8px;
+}
+h2 {
+  font-size: 26px;
+}
+button,
+select,
+.upload {
+  font: inherit;
+  background: white;
+  color: #174e49;
+  border: 1px solid #aebfb9;
+  padding: 7px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+button.primary,
+.upload {
+  background: #126859;
+  color: white;
+  border: 1px solid #6ac4b2;
+}
+button:hover:not(:disabled),
+.upload:hover {
+  background: #d8f1e8;
+  color: #102f36;
+}
+.upload {
+  position: relative;
+  overflow: hidden;
+}
+.upload input {
+  opacity: 0;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  cursor: pointer;
+}
+.upload:focus-within,
+:focus-visible {
+  outline: 3px solid #de8430;
+}
+input {
+  accent-color: #0a7d6a;
+}
+.toolbar > :first-child {
+  margin-right: auto;
+  overflow-wrap: anywhere;
+}
+.metrics,
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-top: 18px;
+}
+.tile,
+.metric {
+  min-width: 0;
+  background: white;
+  border: 1px solid #d6e0dc;
+  padding: 22px;
+  border-radius: 7px;
+}
+.metric > * {
+  display: block;
+}
+.metric label,
+.heading {
+  font: 600 12px/1.5 system-ui;
+  letter-spacing: 1px;
+  color: #41665f;
+  text-transform: uppercase;
+}
+.metric strong {
+  font:
+    36px/1.5 Georgia,
+    serif;
+}
+p,
+small,
+footer {
+  color: #52676a;
+}
+p {
+  font-size: 14px;
+}
+.certificate {
+  border-left: 3px solid #138676;
+  padding: 7px 12px;
+}
+[role="alert"] {
+  padding: 12px 20px;
+  background: #ffe5d4;
+  color: #692108;
+}
+.grid {
+  grid-template-columns: 1.12fr 1fr;
+}
+.row {
+  display: grid;
+  grid-template-columns: 72px 1fr 1.65fr 56px;
+  gap: 6px;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px solid #e2ebe6;
+  font-size: 14px;
+}
+.heading {
+  font-size: 11px;
+}
+.row button {
+  padding: 3px;
+}
+.row label {
+  white-space: nowrap;
+  cursor: pointer;
+}
+.family {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.molecules {
+  max-height: 530px;
+  overflow: auto;
+}
+.bar {
+  position: relative;
+  display: block;
+  margin-right: 52px;
+  background: #edf3f1;
+  height: 11px;
+}
+.bar i {
+  display: block;
+  height: 100%;
+}
+.bar b {
+  position: absolute;
+  right: -46px;
+  top: -5px;
+  font-weight: 500;
+}
+.slider {
+  margin: 20px 0;
+  font-weight: 600;
+}
+.slider input {
+  flex: 1;
+  min-width: 70px;
+}
+svg {
+  display: block;
+  width: 100%;
+}
+svg rect {
+  cursor: crosshair;
+}
+.legend {
+  margin: 9px auto;
+  width: 80%;
+  font-size: 13px;
+}
+.legend i {
+  height: 9px;
+  flex: 1;
+  background: linear-gradient(to right, hsl(173 46% 97%), hsl(173 46% 24%));
+}
+.pair {
+  padding: 14px;
+  background: #f4f7f6;
+  overflow-wrap: anywhere;
+}
+.pair b {
+  font:
+    30px Georgia,
+    serif;
+  float: right;
+  margin-left: 10px;
+}
+.pair select {
+  padding: 4px;
+  margin: 2px 6px 2px 0;
+}
+.moves {
+  margin-top: 16px;
+}
+.swap {
+  border-top: 1px solid #dfebe5;
+  padding: 8px 0;
+}
+.swap > * {
+  flex: 1;
+}
+.swap button {
+  flex: 0;
+}
+footer {
+  padding: 22px 0 32px;
+  font-size: 13px;
+}
+@media (max-width: 850px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .metrics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 530px) {
+  .tile,
+  .metric,
+  header {
+    padding: 14px;
+  }
+  .metric strong {
+    font-size: 28px;
+  }
+  .metric label {
+    font-size: 10px;
+  }
+  .metrics,
+  .grid {
+    gap: 7px;
+  }
+  .toolbar {
+    gap: 6px;
+  }
+  .row {
+    grid-template-columns: 58px 1fr 1.45fr 49px;
+    font-size: 12px;
+    gap: 4px;
+  }
+  .heading {
+    font-size: 9px;
+  }
+  .swap {
+    font-size: 12px;
+  }
+  .swap b {
+    flex-basis: 100%;
+  }
+  button,
+  select {
+    font-size: 13px;
+  }
+  .bar b {
+    top: -3px;
+  }
+}

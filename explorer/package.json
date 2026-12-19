@@ -1,0 +1,19 @@
+{
+  "name": "fingerprint-panel-explorer",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {"node": ">=20"},
+  "scripts": {
+    "start": "python3 -m http.server 8787 --bind 127.0.0.1",
+    "test": "node --test test/*.test.js",
+    "browser": "node test/browser.js"
+  },
+  "dependencies": {
+    "preact": "^10.27.2",
+    "htm": "^3.1.1"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.55.0"
+  }
+}
