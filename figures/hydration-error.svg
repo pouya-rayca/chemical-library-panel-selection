@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="404" viewBox="0 0 960 404" role="img" aria-labelledby="title description">
+<title id="title">Hydration error falls as the panel grows</title>
+<desc id="description">At a 0.55 similarity cutoff, integrated variance reaches 1.785 kcal/mol MAE with 128 labels. Random selection reaches 1.866.</desc>
+<rect width="960" height="404" rx="16" fill="#10252b"/>
+<text x="34" y="46" fill="#f1f7ff" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start">Hydration error falls as the panel grows</text>
+<text x="37" y="82" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="450" text-anchor="start">Mean absolute error  /  kcal per mol</text>
+<line x1="93" y1="291.8" x2="723" y2="291.8" stroke="#35455c" stroke-width="1"/>
+<text x="77" y="297.8" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="450" text-anchor="end">1.8</text>
+<line x1="93" y1="237.2" x2="723" y2="237.2" stroke="#35455c" stroke-width="1"/>
+<text x="77" y="243.2" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="450" text-anchor="end">2.1</text>
+<line x1="93" y1="182.6" x2="723" y2="182.6" stroke="#35455c" stroke-width="1"/>
+<text x="77" y="188.6" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="450" text-anchor="end">2.4</text>
+<line x1="93" y1="128" x2="723" y2="128" stroke="#35455c" stroke-width="1"/>
+<text x="77" y="134" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="450" text-anchor="end">2.7</text>
+<line x1="136" y1="107.58" x2="321" y2="154.426" stroke="#ffb56b" stroke-width="3"/>
+<line x1="321" y1="154.426" x2="506" y2="200.909" stroke="#ffb56b" stroke-width="3"/>
+<line x1="506" y1="200.909" x2="691" y2="271.598" stroke="#ffb56b" stroke-width="3"/>
+<circle cx="136" cy="107.58" r="5" fill="#ffb56b"/>
+<circle cx="321" cy="154.426" r="5" fill="#ffb56b"/>
+<circle cx="506" cy="200.909" r="5" fill="#ffb56b"/>
+<circle cx="691" cy="271.598" r="5" fill="#ffb56b"/>
+<line x1="691" y1="271.598" x2="752" y2="218" stroke="#ffb56b" stroke-width="1.8"/>
+<text x="765" y="223" fill="#ffb56b" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" text-anchor="start">Entropy</text>
+<text x="928" y="223" fill="#ffb56b" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="end">1.911</text>
+<line x1="136" y1="131.931" x2="321" y2="180.398" stroke="#a0baff" stroke-width="3"/>
+<line x1="321" y1="180.398" x2="506" y2="226.025" stroke="#a0baff" stroke-width="3"/>
+<line x1="506" y1="226.025" x2="691" y2="279.752" stroke="#a0baff" stroke-width="3"/>
+<circle cx="136" cy="131.931" r="5" fill="#a0baff"/>
+<circle cx="321" cy="180.398" r="5" fill="#a0baff"/>
+<circle cx="506" cy="226.025" r="5" fill="#a0baff"/>
+<circle cx="691" cy="279.752" r="5" fill="#a0baff"/>
+<line x1="691" y1="279.752" x2="752" y2="262" stroke="#a0baff" stroke-width="1.8"/>
+<text x="765" y="267" fill="#a0baff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" text-anchor="start">Random</text>
+<text x="928" y="267" fill="#a0baff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="end">1.866</text>
+<line x1="136" y1="140.867" x2="321" y2="188.078" stroke="#55deca" stroke-width="3"/>
+<line x1="321" y1="188.078" x2="506" y2="236.636" stroke="#55deca" stroke-width="3"/>
+<line x1="506" y1="236.636" x2="691" y2="294.475" stroke="#55deca" stroke-width="3"/>
+<circle cx="136" cy="140.867" r="5" fill="#55deca"/>
+<circle cx="321" cy="188.078" r="5" fill="#55deca"/>
+<circle cx="506" cy="236.636" r="5" fill="#55deca"/>
+<circle cx="691" cy="294.475" r="5" fill="#55deca"/>
+<line x1="691" y1="294.475" x2="752" y2="306" stroke="#55deca" stroke-width="1.8"/>
+<text x="765" y="311" fill="#55deca" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" text-anchor="start">Integrated</text>
+<text x="928" y="311" fill="#55deca" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="end">1.785</text>
+<text x="136" y="335" fill="#f1f7ff" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="middle">16 labels</text>
+<text x="321" y="335" fill="#f1f7ff" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="middle">32 labels</text>
+<text x="506" y="335" fill="#f1f7ff" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="middle">64 labels</text>
+<text x="691" y="335" fill="#f1f7ff" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="middle">128 labels</text>
+<line x1="34" y1="350" x2="926" y2="350" stroke="#35455c" stroke-width="1"/>
+<text x="34" y="383" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="450" text-anchor="start">FreeSolv   /   642 molecules   /   cutoff 0.55   /   ten seeds   /   three of the four selection rules</text>
+</svg>
