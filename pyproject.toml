@@ -17,10 +17,10 @@ test = ["pytest>=8", "httpx2>=2", "fastapi>=0.168", "starlette>=1.11", "sqlalche
 panel-diversity = "paneldiversity.__main__:main"
 
 [tool.setuptools]
-packages = ["paneldiversity"]
+packages = ["paneldiversity", "hydration"]
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+testpaths = ["tests", "hydration/tests"]
 
 [tool.setuptools.package-data]
 paneldiversity = ["schema.sql"]

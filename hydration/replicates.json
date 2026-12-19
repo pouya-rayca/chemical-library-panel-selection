@@ -1,0 +1,473 @@
+{
+  "seeds": [
+    614,
+    615,
+    616,
+    617,
+    618,
+    619,
+    620,
+    621,
+    622,
+    623
+  ],
+  "records": 642,
+  "source": {
+    "revision": "134cd763f95d54d818fc0618095aa01cbe470fc3",
+    "url": "https://raw.githubusercontent.com/MobleyLab/FreeSolv/134cd763f95d54d818fc0618095aa01cbe470fc3/database.txt",
+    "sha256": "2d13f095713bc39b85f85dd7b4e5483fbb12fc694bf253bb1d92a4c4d484f260",
+    "python": "3.12.3",
+    "rdkit": "2026.09.3",
+    "numpy": "2.5.5"
+  },
+  "summary": [
+    {
+      "threshold": 0.55,
+      "budget": 16,
+      "method": "coverage",
+      "mean_mae": 2.7819846106909147,
+      "mean_similarity": 0.2753967778915749,
+      "mean_delta": 0.10360945493145526,
+      "delta_sd": 0.11682539680827068,
+      "delta_range": [
+        -0.08177925033663459,
+        0.2438702907420695
+      ],
+      "wins": 2
+    },
+    {
+      "threshold": 0.55,
+      "budget": 16,
+      "method": "entropy",
+      "mean_mae": 2.8122341715089205,
+      "mean_similarity": 0.17028459018412487,
+      "mean_delta": 0.13385901574946107,
+      "delta_sd": 0.14707933688577426,
+      "delta_range": [
+        -0.06978466922032074,
+        0.34887473015552867
+      ],
+      "wins": 2
+    },
+    {
+      "threshold": 0.55,
+      "budget": 16,
+      "method": "integrated",
+      "mean_mae": 2.6292686224430577,
+      "mean_similarity": 0.2721069227229713,
+      "mean_delta": -0.04910653331640151,
+      "delta_sd": 0.11550051527911266,
+      "delta_range": [
+        -0.19538451812281907,
+        0.14974307850095409
+      ],
+      "wins": 6
+    },
+    {
+      "threshold": 0.55,
+      "budget": 16,
+      "method": "random",
+      "mean_mae": 2.6783751557594595,
+      "mean_similarity": 0.23385158937678896,
+      "mean_delta": 0.0,
+      "delta_sd": 0.0,
+      "delta_range": [
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    {
+      "threshold": 0.55,
+      "budget": 32,
+      "method": "coverage",
+      "mean_mae": 2.372572510285491,
+      "mean_similarity": 0.30966419235646014,
+      "mean_delta": -0.03952006432832492,
+      "delta_sd": 0.08439227197685463,
+      "delta_range": [
+        -0.17580050073317094,
+        0.11895356126788098
+      ],
+      "wins": 8
+    },
+    {
+      "threshold": 0.55,
+      "budget": 32,
+      "method": "entropy",
+      "mean_mae": 2.5547763596616777,
+      "mean_similarity": 0.2268771069563073,
+      "mean_delta": 0.14268378504786122,
+      "delta_sd": 0.06208206376232648,
+      "delta_range": [
+        0.05429147376228528,
+        0.26211891542484617
+      ],
+      "wins": 0
+    },
+    {
+      "threshold": 0.55,
+      "budget": 32,
+      "method": "integrated",
+      "mean_mae": 2.369903959367744,
+      "mean_similarity": 0.3052965949923231,
+      "mean_delta": -0.04218861524607241,
+      "delta_sd": 0.07336060277195172,
+      "delta_range": [
+        -0.1360415956342784,
+        0.1288191253729472
+      ],
+      "wins": 9
+    },
+    {
+      "threshold": 0.55,
+      "budget": 32,
+      "method": "random",
+      "mean_mae": 2.4120925746138164,
+      "mean_similarity": 0.27492308268657295,
+      "mean_delta": 0.0,
+      "delta_sd": 0.0,
+      "delta_range": [
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    {
+      "threshold": 0.55,
+      "budget": 64,
+      "method": "coverage",
+      "mean_mae": 2.1732671944033974,
+      "mean_similarity": 0.3434671752398959,
+      "mean_delta": 0.011872565470852012,
+      "delta_sd": 0.048387731912420136,
+      "delta_range": [
+        -0.05621632043410192,
+        0.09332263671336515
+      ],
+      "wins": 5
+    },
+    {
+      "threshold": 0.55,
+      "budget": 64,
+      "method": "entropy",
+      "mean_mae": 2.2994087347620717,
+      "mean_similarity": 0.28601607244640637,
+      "mean_delta": 0.13801410582952672,
+      "delta_sd": 0.0809270857399595,
+      "delta_range": [
+        0.047078204545271264,
+        0.30020902847264075
+      ],
+      "wins": 0
+    },
+    {
+      "threshold": 0.55,
+      "budget": 64,
+      "method": "integrated",
+      "mean_mae": 2.103093893092103,
+      "mean_similarity": 0.3403885273648656,
+      "mean_delta": -0.05830073584044223,
+      "delta_sd": 0.047675278839864575,
+      "delta_range": [
+        -0.12517153831785705,
+        0.02896328772766382
+      ],
+      "wins": 9
+    },
+    {
+      "threshold": 0.55,
+      "budget": 64,
+      "method": "random",
+      "mean_mae": 2.161394628932545,
+      "mean_similarity": 0.3165148869146782,
+      "mean_delta": 0.0,
+      "delta_sd": 0.0,
+      "delta_range": [
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    {
+      "threshold": 0.55,
+      "budget": 128,
+      "method": "coverage",
+      "mean_mae": 1.8116533591200124,
+      "mean_similarity": 0.37627306162527574,
+      "mean_delta": -0.05458977711972011,
+      "delta_sd": 0.029531123074202074,
+      "delta_range": [
+        -0.10782577998896146,
+        -0.017217884405312946
+      ],
+      "wins": 10
+    },
+    {
+      "threshold": 0.55,
+      "budget": 128,
+      "method": "entropy",
+      "mean_mae": 1.910957941992454,
+      "mean_similarity": 0.3421195955402357,
+      "mean_delta": 0.044714805752721014,
+      "delta_sd": 0.037659547666258605,
+      "delta_range": [
+        -0.015576685001320936,
+        0.1056406434459306
+      ],
+      "wins": 2
+    },
+    {
+      "threshold": 0.55,
+      "budget": 128,
+      "method": "integrated",
+      "mean_mae": 1.7852893529520242,
+      "mean_similarity": 0.3722814398492901,
+      "mean_delta": -0.08095378328770889,
+      "delta_sd": 0.040732206841092355,
+      "delta_range": [
+        -0.15652636362307196,
+        -0.0238729237687674
+      ],
+      "wins": 10
+    },
+    {
+      "threshold": 0.55,
+      "budget": 128,
+      "method": "random",
+      "mean_mae": 1.8662431362397327,
+      "mean_similarity": 0.3576051936689367,
+      "mean_delta": 0.0,
+      "delta_sd": 0.0,
+      "delta_range": [
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    {
+      "threshold": 1.0,
+      "budget": 16,
+      "method": "coverage",
+      "mean_mae": 2.7173980265665962,
+      "mean_similarity": 0.30526393128094387,
+      "mean_delta": 0.08362015038656181,
+      "delta_sd": 0.12229227104525621,
+      "delta_range": [
+        -0.08071021575298461,
+        0.2932348304148861
+      ],
+      "wins": 2
+    },
+    {
+      "threshold": 1.0,
+      "budget": 16,
+      "method": "entropy",
+      "mean_mae": 2.6844727997122084,
+      "mean_similarity": 0.1835152765313371,
+      "mean_delta": 0.050694923532174155,
+      "delta_sd": 0.10960817082120887,
+      "delta_range": [
+        -0.059117139084175464,
+        0.26107488689065483
+      ],
+      "wins": 4
+    },
+    {
+      "threshold": 1.0,
+      "budget": 16,
+      "method": "integrated",
+      "mean_mae": 2.606142212352286,
+      "mean_similarity": 0.3073308530622275,
+      "mean_delta": -0.027635663827747986,
+      "delta_sd": 0.10056215608152055,
+      "delta_range": [
+        -0.19130982495052617,
+        0.11393896816021108
+      ],
+      "wins": 6
+    },
+    {
+      "threshold": 1.0,
+      "budget": 16,
+      "method": "random",
+      "mean_mae": 2.633777876180034,
+      "mean_similarity": 0.25427509182790275,
+      "mean_delta": 0.0,
+      "delta_sd": 0.0,
+      "delta_range": [
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    {
+      "threshold": 1.0,
+      "budget": 32,
+      "method": "coverage",
+      "mean_mae": 2.340527026869609,
+      "mean_similarity": 0.35400745441146136,
+      "mean_delta": -0.05095710529735607,
+      "delta_sd": 0.05139174154752001,
+      "delta_range": [
+        -0.14387894096200618,
+        0.03537616639477484
+      ],
+      "wins": 9
+    },
+    {
+      "threshold": 1.0,
+      "budget": 32,
+      "method": "entropy",
+      "mean_mae": 2.566576297309523,
+      "mean_similarity": 0.23963645218763946,
+      "mean_delta": 0.17509216514255843,
+      "delta_sd": 0.0648209272500861,
+      "delta_range": [
+        0.01659028424354712,
+        0.2507877288589744
+      ],
+      "wins": 0
+    },
+    {
+      "threshold": 1.0,
+      "budget": 32,
+      "method": "integrated",
+      "mean_mae": 2.350124722269864,
+      "mean_similarity": 0.3494906858918476,
+      "mean_delta": -0.041359409897101004,
+      "delta_sd": 0.0677990801754199,
+      "delta_range": [
+        -0.17710720027365492,
+        0.06816581126962426
+      ],
+      "wins": 8
+    },
+    {
+      "threshold": 1.0,
+      "budget": 32,
+      "method": "random",
+      "mean_mae": 2.3914841321669655,
+      "mean_similarity": 0.30690846631801383,
+      "mean_delta": 0.0,
+      "delta_sd": 0.0,
+      "delta_range": [
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    {
+      "threshold": 1.0,
+      "budget": 64,
+      "method": "coverage",
+      "mean_mae": 2.068575067324658,
+      "mean_similarity": 0.4026694286408601,
+      "mean_delta": -0.05688385188148468,
+      "delta_sd": 0.05573036340514084,
+      "delta_range": [
+        -0.15877962175734295,
+        0.041203992543748215
+      ],
+      "wins": 9
+    },
+    {
+      "threshold": 1.0,
+      "budget": 64,
+      "method": "entropy",
+      "mean_mae": 2.2667459675107784,
+      "mean_similarity": 0.30666431191194876,
+      "mean_delta": 0.14128704830463595,
+      "delta_sd": 0.08158501711455698,
+      "delta_range": [
+        -0.004648169419858704,
+        0.23996669271445328
+      ],
+      "wins": 1
+    },
+    {
+      "threshold": 1.0,
+      "budget": 64,
+      "method": "integrated",
+      "mean_mae": 2.001348144364839,
+      "mean_similarity": 0.399988612865163,
+      "mean_delta": -0.12411077484130369,
+      "delta_sd": 0.06978759293407062,
+      "delta_range": [
+        -0.2481173839088862,
+        -0.03598945378415214
+      ],
+      "wins": 10
+    },
+    {
+      "threshold": 1.0,
+      "budget": 64,
+      "method": "random",
+      "mean_mae": 2.1254589192061415,
+      "mean_similarity": 0.3604674247673805,
+      "mean_delta": 0.0,
+      "delta_sd": 0.0,
+      "delta_range": [
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    {
+      "threshold": 1.0,
+      "budget": 128,
+      "method": "coverage",
+      "mean_mae": 1.6904542913596026,
+      "mean_similarity": 0.44681194742085734,
+      "mean_delta": -0.10963482241001687,
+      "delta_sd": 0.026791128942911895,
+      "delta_range": [
+        -0.14443003062265802,
+        -0.05932761014618755
+      ],
+      "wins": 10
+    },
+    {
+      "threshold": 1.0,
+      "budget": 128,
+      "method": "entropy",
+      "mean_mae": 1.8637722493068563,
+      "mean_similarity": 0.37524294824257926,
+      "mean_delta": 0.0636831355372369,
+      "delta_sd": 0.041286268055915364,
+      "delta_range": [
+        0.004317019480892893,
+        0.13035741989215038
+      ],
+      "wins": 0
+    },
+    {
+      "threshold": 1.0,
+      "budget": 128,
+      "method": "integrated",
+      "mean_mae": 1.6589893528274247,
+      "mean_similarity": 0.44839360769857545,
+      "mean_delta": -0.14109976094219454,
+      "delta_sd": 0.037597206840004935,
+      "delta_range": [
+        -0.18475064304542885,
+        -0.06840213148902628
+      ],
+      "wins": 10
+    },
+    {
+      "threshold": 1.0,
+      "budget": 128,
+      "method": "random",
+      "mean_mae": 1.8000891137696193,
+      "mean_similarity": 0.4205873551268423,
+      "mean_delta": 0.0,
+      "delta_sd": 0.0,
+      "delta_range": [
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    }
+  ]
+}

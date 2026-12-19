@@ -1,0 +1,597 @@
+{
+  "source": {
+    "revision": "134cd763f95d54d818fc0618095aa01cbe470fc3",
+    "url": "https://raw.githubusercontent.com/MobleyLab/FreeSolv/134cd763f95d54d818fc0618095aa01cbe470fc3/database.txt",
+    "sha256": "2d13f095713bc39b85f85dd7b4e5483fbb12fc694bf253bb1d92a4c4d484f260",
+    "python": "3.12.3",
+    "rdkit": "2026.09.3",
+    "numpy": "2.5.5"
+  },
+  "protocol": {
+    "folds": 5,
+    "budgets": [
+      16,
+      32,
+      64,
+      128
+    ],
+    "seed": 614,
+    "ridge": 0.1,
+    "thresholds": [
+      1.0,
+      0.55
+    ]
+  },
+  "records": 642,
+  "results": [
+    {
+      "threshold": 1.0,
+      "fold_sizes": [
+        129,
+        129,
+        128,
+        128,
+        128
+      ],
+      "comparisons": [
+        {
+          "method": "coverage",
+          "budget": 16,
+          "mae": 2.773944260412032,
+          "rmse": 3.924184426829942,
+          "mean_nearest_similarity": 0.303929554840272,
+          "error_p90": 5.676990112460135,
+          "paired_mae_minus_random": 0.2508078183763728,
+          "paired_fold_deltas": [
+            0.41201623457563485,
+            0.19413876755788728,
+            0.5294438223601211,
+            -0.3787859613776595,
+            0.49640951497384267
+          ],
+          "fold_wins_over_random": 1
+        },
+        {
+          "method": "entropy",
+          "budget": 16,
+          "mae": 2.735147669215992,
+          "rmse": 3.6522477317211495,
+          "mean_nearest_similarity": 0.20040861635813378,
+          "error_p90": 5.710388543490352,
+          "paired_mae_minus_random": 0.2120112271803329,
+          "paired_fold_deltas": [
+            0.1784541367577969,
+            0.39136298764647726,
+            0.3530626525899383,
+            0.13294371642691175,
+            0.0030936216208244244
+          ],
+          "fold_wins_over_random": 0
+        },
+        {
+          "method": "integrated",
+          "budget": 16,
+          "mae": 2.600592431533031,
+          "rmse": 3.7177240290735782,
+          "mean_nearest_similarity": 0.3077628165244771,
+          "error_p90": 5.461738280389838,
+          "paired_mae_minus_random": 0.07745598949737152,
+          "paired_fold_deltas": [
+            0.20323101891482684,
+            0.02401382955437481,
+            0.2743795724485535,
+            -0.31664119990845063,
+            0.20173162593478394
+          ],
+          "fold_wins_over_random": 1
+        },
+        {
+          "method": "random",
+          "budget": 16,
+          "mae": 2.5231364420356592,
+          "rmse": 3.416706625395259,
+          "mean_nearest_similarity": 0.2613966404842769,
+          "error_p90": 4.903816356685439,
+          "paired_mae_minus_random": 0.0,
+          "paired_fold_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fold_wins_over_random": 0
+        },
+        {
+          "method": "coverage",
+          "budget": 32,
+          "mae": 2.308921855605455,
+          "rmse": 3.240741095840386,
+          "mean_nearest_similarity": 0.3538481026861998,
+          "error_p90": 4.954933965538889,
+          "paired_mae_minus_random": -0.0948105747045917,
+          "paired_fold_deltas": [
+            -0.014590047406471629,
+            -0.07064373930342115,
+            -0.14061818039559346,
+            -0.368766443934586,
+            0.11975001124602558
+          ],
+          "fold_wins_over_random": 4
+        },
+        {
+          "method": "entropy",
+          "budget": 32,
+          "mae": 2.599412520273196,
+          "rmse": 3.340200565626153,
+          "mean_nearest_similarity": 0.24592776914771072,
+          "error_p90": 5.269130718987202,
+          "paired_mae_minus_random": 0.19568008996314953,
+          "paired_fold_deltas": [
+            -0.04482754702040745,
+            0.263410955353063,
+            0.27226929290858304,
+            0.19828801996943332,
+            0.2906095471331509
+          ],
+          "fold_wins_over_random": 1
+        },
+        {
+          "method": "integrated",
+          "budget": 32,
+          "mae": 2.3746340966311377,
+          "rmse": 3.4483053726489366,
+          "mean_nearest_similarity": 0.34822128460755963,
+          "error_p90": 5.157385317344698,
+          "paired_mae_minus_random": -0.029098333678908732,
+          "paired_fold_deltas": [
+            -0.14851636146780975,
+            0.23751898792660942,
+            0.006861733523137459,
+            -0.36606891705925215,
+            0.12356289419982903
+          ],
+          "fold_wins_over_random": 2
+        },
+        {
+          "method": "random",
+          "budget": 32,
+          "mae": 2.4037324303100465,
+          "rmse": 3.296191744684026,
+          "mean_nearest_similarity": 0.3123183845670422,
+          "error_p90": 4.762914624433916,
+          "paired_mae_minus_random": 0.0,
+          "paired_fold_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fold_wins_over_random": 0
+        },
+        {
+          "method": "coverage",
+          "budget": 64,
+          "mae": 2.0135027759053385,
+          "rmse": 2.8781084995780635,
+          "mean_nearest_similarity": 0.40076893704128635,
+          "error_p90": 4.424414052210437,
+          "paired_mae_minus_random": -0.059441925785633835,
+          "paired_fold_deltas": [
+            -0.03494866204672277,
+            -0.10033961109793083,
+            -0.13006475269749038,
+            -0.03050677090260178,
+            -0.001221672639881339
+          ],
+          "fold_wins_over_random": 5
+        },
+        {
+          "method": "entropy",
+          "budget": 64,
+          "mae": 2.3129113944054254,
+          "rmse": 2.9604778848983995,
+          "mean_nearest_similarity": 0.3117659520029867,
+          "error_p90": 4.492028576742993,
+          "paired_mae_minus_random": 0.23996669271445328,
+          "paired_fold_deltas": [
+            0.15855782077402097,
+            0.2101861118409492,
+            0.5850082631094569,
+            0.2644005842404752,
+            -0.01745064879252709
+          ],
+          "fold_wins_over_random": 1
+        },
+        {
+          "method": "integrated",
+          "budget": 64,
+          "mae": 1.9902963614475402,
+          "rmse": 2.8370679780608135,
+          "mean_nearest_similarity": 0.4006001487803292,
+          "error_p90": 4.142175831525455,
+          "paired_mae_minus_random": -0.082648340243432,
+          "paired_fold_deltas": [
+            -0.03621182879072928,
+            -0.12920399423771955,
+            -0.07747020231978047,
+            -0.10084921485390516,
+            -0.06950553021391938
+          ],
+          "fold_wins_over_random": 5
+        },
+        {
+          "method": "random",
+          "budget": 64,
+          "mae": 2.072944701690972,
+          "rmse": 2.943365948111652,
+          "mean_nearest_similarity": 0.36779549390211225,
+          "error_p90": 4.44528997083285,
+          "paired_mae_minus_random": 0.0,
+          "paired_fold_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fold_wins_over_random": 0
+        },
+        {
+          "method": "coverage",
+          "budget": 128,
+          "mae": 1.662400426103816,
+          "rmse": 2.4018920753093718,
+          "mean_nearest_similarity": 0.4427071318181106,
+          "error_p90": 3.539488194953365,
+          "paired_mae_minus_random": -0.10939380458644443,
+          "paired_fold_deltas": [
+            -0.13164403040982078,
+            -0.11243588936491895,
+            -0.05486474880862914,
+            -0.06620468812774685,
+            -0.1816220700445294
+          ],
+          "fold_wins_over_random": 5
+        },
+        {
+          "method": "entropy",
+          "budget": 128,
+          "mae": 1.8065049956444956,
+          "rmse": 2.444548166600753,
+          "mean_nearest_similarity": 0.3856858134492497,
+          "error_p90": 3.710262482599255,
+          "paired_mae_minus_random": 0.034710764954235016,
+          "paired_fold_deltas": [
+            0.037627758340186314,
+            0.05665830493953102,
+            0.12763278022983318,
+            0.1455548332362535,
+            -0.1941141061415918
+          ],
+          "fold_wins_over_random": 1
+        },
+        {
+          "method": "integrated",
+          "budget": 128,
+          "mae": 1.6041593676421975,
+          "rmse": 2.366439278732347,
+          "mean_nearest_similarity": 0.4524685379359181,
+          "error_p90": 3.3277002539303893,
+          "paired_mae_minus_random": -0.16763486304806327,
+          "paired_fold_deltas": [
+            -0.22595106076507163,
+            -0.193719685738056,
+            -0.09219428159185536,
+            -0.08622410353491078,
+            -0.23942580063849278
+          ],
+          "fold_wins_over_random": 5
+        },
+        {
+          "method": "random",
+          "budget": 128,
+          "mae": 1.7717942306902608,
+          "rmse": 2.589605011971357,
+          "mean_nearest_similarity": 0.4222337714575188,
+          "error_p90": 3.8474549493374477,
+          "paired_mae_minus_random": 0.0,
+          "paired_fold_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fold_wins_over_random": 0
+        }
+      ]
+    },
+    {
+      "threshold": 0.55,
+      "fold_sizes": [
+        129,
+        129,
+        128,
+        128,
+        128
+      ],
+      "comparisons": [
+        {
+          "method": "coverage",
+          "budget": 16,
+          "mae": 2.9094134989544806,
+          "rmse": 4.029741563156762,
+          "mean_nearest_similarity": 0.27812154287791907,
+          "error_p90": 6.3228241018388935,
+          "paired_mae_minus_random": 0.19857302030463111,
+          "paired_fold_deltas": [
+            0.046408293616571485,
+            -0.03245125216815811,
+            0.04040923211270753,
+            0.33025636900190136,
+            0.6112361230160772
+          ],
+          "fold_wins_over_random": 1
+        },
+        {
+          "method": "entropy",
+          "budget": 16,
+          "mae": 3.059715208805378,
+          "rmse": 3.9060799263463695,
+          "mean_nearest_similarity": 0.1723930969070434,
+          "error_p90": 5.979563459021022,
+          "paired_mae_minus_random": 0.34887473015552867,
+          "paired_fold_deltas": [
+            1.6014794229797344,
+            0.596299208881597,
+            -0.1887393286295188,
+            -0.12574398120097752,
+            -0.1506406491559285
+          ],
+          "fold_wins_over_random": 3
+        },
+        {
+          "method": "integrated",
+          "budget": 16,
+          "mae": 2.7392755491987004,
+          "rmse": 3.8444351416832294,
+          "mean_nearest_similarity": 0.2733144252402029,
+          "error_p90": 5.835470985652389,
+          "paired_mae_minus_random": 0.028435070548851173,
+          "paired_fold_deltas": [
+            -0.1671302023341518,
+            -0.2524704605900453,
+            0.06391681502751337,
+            -0.03605623200479757,
+            0.5376378608021584
+          ],
+          "fold_wins_over_random": 3
+        },
+        {
+          "method": "random",
+          "budget": 16,
+          "mae": 2.7108404786498492,
+          "rmse": 3.6579665426607115,
+          "mean_nearest_similarity": 0.23525318441252135,
+          "error_p90": 5.294290665340493,
+          "paired_mae_minus_random": 0.0,
+          "paired_fold_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fold_wins_over_random": 0
+        },
+        {
+          "method": "coverage",
+          "budget": 32,
+          "mae": 2.4423251652455056,
+          "rmse": 3.4040470461260024,
+          "mean_nearest_similarity": 0.30965550514327356,
+          "error_p90": 5.0291927853296,
+          "paired_mae_minus_random": 0.06021562160386076,
+          "paired_fold_deltas": [
+            0.04788370280949885,
+            -0.2839851721029862,
+            0.019173014937165365,
+            0.2444688057311966,
+            0.2763231684608449
+          ],
+          "fold_wins_over_random": 1
+        },
+        {
+          "method": "entropy",
+          "budget": 32,
+          "mae": 2.4789863904081386,
+          "rmse": 3.265111152402838,
+          "mean_nearest_similarity": 0.22568690125723193,
+          "error_p90": 5.030904979356396,
+          "paired_mae_minus_random": 0.0968768467664943,
+          "paired_fold_deltas": [
+            0.2595322410854531,
+            0.12660797098264565,
+            -0.11336527677493399,
+            0.1539696552417104,
+            0.05613662362154072
+          ],
+          "fold_wins_over_random": 1
+        },
+        {
+          "method": "integrated",
+          "budget": 32,
+          "mae": 2.350114102716453,
+          "rmse": 3.320023891393914,
+          "mean_nearest_similarity": 0.3073878033944626,
+          "error_p90": 4.7959571967024255,
+          "paired_mae_minus_random": -0.03199544092519158,
+          "paired_fold_deltas": [
+            0.05006298414472072,
+            -0.3392391162937528,
+            -0.10856926384599877,
+            -0.050826934246333735,
+            0.2903543853833649
+          ],
+          "fold_wins_over_random": 3
+        },
+        {
+          "method": "random",
+          "budget": 32,
+          "mae": 2.3821095436416444,
+          "rmse": 3.312013467938217,
+          "mean_nearest_similarity": 0.2802142393024139,
+          "error_p90": 4.880303296805401,
+          "paired_mae_minus_random": 0.0,
+          "paired_fold_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fold_wins_over_random": 0
+        },
+        {
+          "method": "coverage",
+          "budget": 64,
+          "mae": 2.185190749924796,
+          "rmse": 3.0244112907822376,
+          "mean_nearest_similarity": 0.3425095798336148,
+          "error_p90": 4.5518369577709015,
+          "paired_mae_minus_random": -0.022686512128938872,
+          "paired_fold_deltas": [
+            0.11711426029145425,
+            -0.5097698616950073,
+            -0.051905958545959835,
+            0.05487655735823815,
+            0.27896558708053093
+          ],
+          "fold_wins_over_random": 2
+        },
+        {
+          "method": "entropy",
+          "budget": 64,
+          "mae": 2.254955466599006,
+          "rmse": 2.9188122392235245,
+          "mean_nearest_similarity": 0.28743183162621766,
+          "error_p90": 4.385109273190222,
+          "paired_mae_minus_random": 0.047078204545271264,
+          "paired_fold_deltas": [
+            0.5103277260758822,
+            -0.028882233885848135,
+            -0.2033260691387635,
+            0.05375542844554705,
+            -0.09950952473217606
+          ],
+          "fold_wins_over_random": 3
+        },
+        {
+          "method": "integrated",
+          "budget": 64,
+          "mae": 2.1053972789089057,
+          "rmse": 2.9407632349558828,
+          "mean_nearest_similarity": 0.3421013195856571,
+          "error_p90": 4.345969888393423,
+          "paired_mae_minus_random": -0.10247998314482952,
+          "paired_fold_deltas": [
+            0.10896577712768682,
+            -0.4577787827119621,
+            -0.2091279454551228,
+            -0.18776588947782735,
+            0.2344307766625671
+          ],
+          "fold_wins_over_random": 3
+        },
+        {
+          "method": "random",
+          "budget": 64,
+          "mae": 2.207877262053735,
+          "rmse": 3.1538124820257316,
+          "mean_nearest_similarity": 0.3186203607682486,
+          "error_p90": 4.489901065584974,
+          "paired_mae_minus_random": 0.0,
+          "paired_fold_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fold_wins_over_random": 0
+        },
+        {
+          "method": "coverage",
+          "budget": 128,
+          "mae": 1.7856555307951962,
+          "rmse": 2.504726666952092,
+          "mean_nearest_similarity": 0.37700384516329866,
+          "error_p90": 3.7385468453978743,
+          "paired_mae_minus_random": -0.02737575613443693,
+          "paired_fold_deltas": [
+            0.007649926073116039,
+            -0.2003802661550721,
+            0.00592842965346263,
+            -0.05343427274624295,
+            0.10443536209484142
+          ],
+          "fold_wins_over_random": 2
+        },
+        {
+          "method": "entropy",
+          "budget": 128,
+          "mae": 1.8671292580369994,
+          "rmse": 2.491504617723423,
+          "mean_nearest_similarity": 0.34365369663448864,
+          "error_p90": 3.7957508669044224,
+          "paired_mae_minus_random": 0.054097971107366395,
+          "paired_fold_deltas": [
+            0.17890165225941104,
+            0.18383935047149916,
+            -0.0956322417542778,
+            0.0025356087904333663,
+            -0.0011431475155164392
+          ],
+          "fold_wins_over_random": 2
+        },
+        {
+          "method": "integrated",
+          "budget": 128,
+          "mae": 1.7891583631608656,
+          "rmse": 2.571061136149039,
+          "mean_nearest_similarity": 0.37151461608013947,
+          "error_p90": 3.552122113229637,
+          "paired_mae_minus_random": -0.0238729237687674,
+          "paired_fold_deltas": [
+            -0.01982747114011904,
+            -0.13444314289972317,
+            -0.015160028588074081,
+            -0.1635936202902457,
+            0.21449186881262428
+          ],
+          "fold_wins_over_random": 4
+        },
+        {
+          "method": "random",
+          "budget": 128,
+          "mae": 1.813031286929633,
+          "rmse": 2.6671492330687867,
+          "mean_nearest_similarity": 0.3637978753931369,
+          "error_p90": 3.811979053483368,
+          "paired_mae_minus_random": 0.0,
+          "paired_fold_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fold_wins_over_random": 0
+        }
+      ]
+    }
+  ],
+  "published_calculation_mae": 1.1135202492211838
+}
