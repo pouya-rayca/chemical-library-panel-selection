@@ -14,6 +14,18 @@ flowchart LR
     A --> B --> C --> D --> E
 ```
 
+## Additional analysis
+
+**[Protecting the worst represented library member](docs/advanced-computation.md)**
+
+The primary optimizer rewards high average similarity. A small or lightly weighted chemical family can receive little coverage even when that average looks attractive. The [Go solver](../science/main.go) asks for the largest similarity floor that every library member can reach through at least one selected representative.
+
+```sh
+python science/export.py < examples/input.json | go run ./science
+```
+
+[Go implementation](science/main.go) · [Test cases](science/main_test.go) · [Example result](science/result.json)
+
 ## Implementation map
 
 | Language | Module | Responsibility |
