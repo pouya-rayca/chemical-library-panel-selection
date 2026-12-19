@@ -26,27 +26,27 @@ def farthest(data):
         chosen.append(node)
         counts[groups[node]] += 1
         nearest = np.maximum(nearest, sim[node])
-    return dict(panel=chosen, coverage=float(nearest @ w))
+    return {"panel": chosen, "coverage": float(nearest @ w)}
 
 
 def experiment():
     rings = ["c1ccccc1", "C1CCCCC1", "c1ccncc1"]
-    data = dict(
-        smiles=[p + r for r in rings for p in ["C", "N", "O", "F"]],
-        groups=[r for r in rings for _ in range(4)],
-        limits=dict.fromkeys(rings, 2),
-    )
+    data = {
+        "smiles": [p + r for r in rings for p in ["C", "N", "O", "F"]],
+        "groups": [r for r in rings for _ in range(4)],
+        "limits": dict.fromkeys(rings, 2),
+    }
     rows = []
     for size in range(1, 7):
-        d = data | dict(size=size)
+        d = data | {"size": size}
         result = analyze(d)
         rows.append(
-            dict(
-                size=size,
-                greedy=result["weighted_coverage"],
-                exact=audit(d, result)["coverage"],
-                farthest=farthest(d)["coverage"],
-            )
+            {
+                "size": size,
+                "greedy": result["weighted_coverage"],
+                "exact": audit(d, result)["coverage"],
+                "farthest": farthest(d)["coverage"],
+            }
         )
     return rows
 

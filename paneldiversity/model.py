@@ -84,10 +84,10 @@ def analyze(data):
         gains.append(-neg)
         best = np.maximum(best, sim[i])
     assigned = np.array(selected)[sim[selected].argmax(axis=0)]
-    return dict(
-        selected=selected,
-        weighted_coverage=float(best @ w),
-        gains_after_required=gains,
-        representative=assigned.tolist(),
-        similarity=best.tolist(),
-    )
+    return {
+        "selected": selected,
+        "weighted_coverage": float(best @ w),
+        "gains_after_required": gains,
+        "representative": assigned.tolist(),
+        "similarity": best.tolist(),
+    }
