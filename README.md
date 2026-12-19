@@ -33,3 +33,15 @@ Coverage depends on radius-two, 2048-bit Morgan fingerprints. The quadratic simi
 Benchmark greedy coverage against an exact small-library oracle. Enumerate combinations after fixing the mandatory members. Skip the search explicitly when the unconstrained count exceeds 50,000. A reported gap of zero certifies optimality only for the supplied finite instance.
 
 See the [analysis](paneldiversity/audit.py) and [regression cases](tests/test_audit.py). The command includes these results under `audit`.
+
+## Reproduce the experiment
+
+**Trace the coverage frontier under a chemical family cap**
+
+For each panel size, compare the lazy solution with exact enumeration and a farthest-first baseline seeded at the first library member. Both heuristics obey the same group caps. Farthest-first minimizes similarity to the nearest selected member and does not directly optimize mean coverage.
+
+```sh
+python -m paneldiversity.experiment
+```
+
+[Experiment code](paneldiversity/experiment.py) · [Recorded results](examples/experiment.json) · [Checks](tests/test_experiment.py)
