@@ -1,7 +1,5 @@
 # Selecting a representative molecular panel with family limits
 
-[![Tracked source bytes by language, including tests](docs/source-bytes.svg)](#implementation-map)
-
 A small panel can cover most of a library and still miss a rare family. The objective here rewards the closest selected analogue for every library member, with optional weights and a ceiling on each family.
 
 Select representative molecular panels with fingerprint coverage and constrained submodular optimization. The package runs as a Python command or as a local experiment service. The included study uses synthetic examples.
@@ -40,19 +38,6 @@ python science/export.py < examples/input.json | go run ./science
 ```
 
 [Go implementation](science/main.go) · [Test cases](science/main_test.go) · [Example result](science/result.json)
-
-## Implementation map
-
-The chart counts bytes in tracked source and test files by extension. It excludes data, documentation, lockfiles and workflow configuration. Rebuild it from the repository root with `python scripts/source_bytes.py` after staging new files. GitHub Linguist uses its own classification rules.
-
-| Language | Module | Responsibility |
-| --- | --- | --- |
-| Python | [Model](paneldiversity/model.py) · [FastAPI](paneldiversity/service.py) | Research computation and experiment API |
-| Go | [Batch client](cmd/batch/batch.go) | Concurrent submissions with ordered receipts |
-| Rust | [Independent calculation](native/check.rs) | Recompute selected measurements from tabular observations |
-| Java | [Comparison utility](native/Compare.java) | Validate keys and numerical tolerances |
-| SQL | [SQLite schema](paneldiversity/schema.sql) | Transactional storage and windowed comparisons |
-| Shell | [Verification script](scripts/check.sh) | Build and run the cross-language checks |
 
 ## Run the study
 
